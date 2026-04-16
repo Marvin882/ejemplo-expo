@@ -1,0 +1,42 @@
+C:\Users\analu\OneDrive\Escritorio\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\bin\Debug\ejercicio_1_6439059.exe.config
+C:\Users\analu\OneDrive\Escritorio\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\bin\Debug\ejercicio_1_6439059.exe
+C:\Users\analu\OneDrive\Escritorio\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\bin\Debug\ejercicio_1_6439059.pdb
+C:\Users\analu\OneDrive\Escritorio\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.csproj.AssemblyReference.cache
+C:\Users\analu\OneDrive\Escritorio\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.Ejemplo1.resources
+C:\Users\analu\OneDrive\Escritorio\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.Properties.Resources.resources
+C:\Users\analu\OneDrive\Escritorio\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.csproj.GenerateResource.cache
+C:\Users\analu\OneDrive\Escritorio\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.csproj.CoreCompileInputs.cache
+C:\Users\analu\OneDrive\Escritorio\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.exe
+C:\Users\analu\OneDrive\Escritorio\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.pdb
+C:\Users\analu\OneDrive\Escritorio\2° Desarrollo de Software\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\bin\Debug\ejercicio_1_6439059.exe
+C:\Users\analu\OneDrive\Escritorio\2° Desarrollo de Software\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\bin\Debug\ejercicio_1_6439059.exe.config
+C:\Users\analu\OneDrive\Escritorio\2° Desarrollo de Software\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.csproj.AssemblyReference.cache
+C:\Users\analu\OneDrive\Escritorio\2° Desarrollo de Software\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.Ejemplo1.resources
+C:\Users\analu\OneDrive\Escritorio\2° Desarrollo de Software\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.Form2.resources
+C:\Users\analu\OneDrive\Escritorio\2° Desarrollo de Software\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.Properties.Resources.resources
+C:\Users\analu\OneDrive\Escritorio\2° Desarrollo de Software\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.csproj.GenerateResource.cache
+C:\Users\analu\OneDrive\Escritorio\2° Desarrollo de Software\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.csproj.CoreCompileInputs.cache
+C:\Users\analu\OneDrive\Escritorio\2° Desarrollo de Software\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.exe
+C:\Users\analu\OneDrive\Escritorio\2° Desarrollo de Software\practica 9\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.pdb
+C:\Users\analu\OneDrive\Escritorio\Practica 10\ejercicio_1_6439059\ejercicio_1_6439059\bin\Debug\ejercicio_1_6439059.exe.config
+C:\Users\analu\OneDrive\Escritorio\Practica 10\ejercicio_1_6439059\ejercicio_1_6439059\bin\Debug\ejercicio_1_6439059.exe
+C:\Users\analu\OneDrive\Escritorio\Practica 10\ejercicio_1_6439059\ejercicio_1_6439059\bin\Debug\ejercicio_1_6439059.pdb
+C:\Users\analu\OneDrive\Escritorio\Practica 10\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.csproj.AssemblyReference.cache
+C:\Users\analu\OneDrive\Escritorio\Practica 10\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.Ejemplo1.resources
+C:\Users\analu\OneDrive\Escritorio\Practica 10\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.Form2.resources
+C:\Users\analu\OneDrive\Escritorio\Practica 10\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.Properties.Resources.resources
+C:\Users\analu\OneDrive\Escritorio\Practica 10\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.csproj.GenerateResource.cache
+C:\Users\analu\OneDrive\Escritorio\Practica 10\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.csproj.CoreCompileInputs.cache
+C:\Users\analu\OneDrive\Escritorio\Practica 10\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.exe
+C:\Users\analu\OneDrive\Escritorio\Practica 10\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.pdb
+C:\Users\analu\OneDrive\Escritorio\Ondas de las pruebas\ejercicio_1_6439059\ejercicio_1_6439059\bin\Debug\ejercicio_1_6439059.exe.config
+C:\Users\analu\OneDrive\Escritorio\Ondas de las pruebas\ejercicio_1_6439059\ejercicio_1_6439059\bin\Debug\ejercicio_1_6439059.exe
+C:\Users\analu\OneDrive\Escritorio\Ondas de las pruebas\ejercicio_1_6439059\ejercicio_1_6439059\bin\Debug\ejercicio_1_6439059.pdb
+C:\Users\analu\OneDrive\Escritorio\Ondas de las pruebas\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.csproj.AssemblyReference.cache
+C:\Users\analu\OneDrive\Escritorio\Ondas de las pruebas\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.Ejemplo1.resources
+C:\Users\analu\OneDrive\Escritorio\Ondas de las pruebas\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.Form2.resources
+C:\Users\analu\OneDrive\Escritorio\Ondas de las pruebas\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.Properties.Resources.resources
+C:\Users\analu\OneDrive\Escritorio\Ondas de las pruebas\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.csproj.GenerateResource.cache
+C:\Users\analu\OneDrive\Escritorio\Ondas de las pruebas\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.csproj.CoreCompileInputs.cache
+C:\Users\analu\OneDrive\Escritorio\Ondas de las pruebas\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.exe
+C:\Users\analu\OneDrive\Escritorio\Ondas de las pruebas\ejercicio_1_6439059\ejercicio_1_6439059\obj\Debug\ejercicio_1_6439059.pdb

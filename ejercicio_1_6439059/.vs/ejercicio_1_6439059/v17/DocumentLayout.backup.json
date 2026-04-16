@@ -1,0 +1,99 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\analu\\OneDrive\\Escritorio\\Ondas de las pruebas\\ejercicio_1_6439059\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10C6381A-A5BA-4A91-9972-0B61DF115177}|ejercicio_1_6439059\\ejercicio_1_6439059.csproj|c:\\users\\analu\\onedrive\\escritorio\\ondas de las pruebas\\ejercicio_1_6439059\\ejercicio_1_6439059\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10C6381A-A5BA-4A91-9972-0B61DF115177}|ejercicio_1_6439059\\ejercicio_1_6439059.csproj|solutionrelative:ejercicio_1_6439059\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10C6381A-A5BA-4A91-9972-0B61DF115177}|ejercicio_1_6439059\\ejercicio_1_6439059.csproj|C:\\Users\\analu\\OneDrive\\Escritorio\\Ondas de las pruebas\\ejercicio_1_6439059\\ejercicio_1_6439059\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{10C6381A-A5BA-4A91-9972-0B61DF115177}|ejercicio_1_6439059\\ejercicio_1_6439059.csproj|solutionrelative:ejercicio_1_6439059\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10C6381A-A5BA-4A91-9972-0B61DF115177}|ejercicio_1_6439059\\ejercicio_1_6439059.csproj|C:\\Users\\analu\\OneDrive\\Escritorio\\Ondas de las pruebas\\ejercicio_1_6439059\\ejercicio_1_6439059\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10C6381A-A5BA-4A91-9972-0B61DF115177}|ejercicio_1_6439059\\ejercicio_1_6439059.csproj|solutionrelative:ejercicio_1_6439059\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10C6381A-A5BA-4A91-9972-0B61DF115177}|ejercicio_1_6439059\\ejercicio_1_6439059.csproj|C:\\Users\\analu\\OneDrive\\Escritorio\\Ondas de las pruebas\\ejercicio_1_6439059\\ejercicio_1_6439059\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{10C6381A-A5BA-4A91-9972-0B61DF115177}|ejercicio_1_6439059\\ejercicio_1_6439059.csproj|solutionrelative:ejercicio_1_6439059\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\analu\\OneDrive\\Escritorio\\Ondas de las pruebas\\ejercicio_1_6439059\\ejercicio_1_6439059\\Form2.cs",
+              "RelativeDocumentMoniker": "ejercicio_1_6439059\\Form2.cs",
+              "ToolTip": "C:\\Users\\analu\\OneDrive\\Escritorio\\Ondas de las pruebas\\ejercicio_1_6439059\\ejercicio_1_6439059\\Form2.cs",
+              "RelativeToolTip": "ejercicio_1_6439059\\Form2.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T13:31:42.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\analu\\OneDrive\\Escritorio\\Ondas de las pruebas\\ejercicio_1_6439059\\ejercicio_1_6439059\\Form2.cs",
+              "RelativeDocumentMoniker": "ejercicio_1_6439059\\Form2.cs",
+              "ToolTip": "C:\\Users\\analu\\OneDrive\\Escritorio\\2\u00B0 Desarrollo de Software\\practica 9\\ejercicio_1_6439059\\ejercicio_1_6439059\\Form2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\2\u00B0 Desarrollo de Software\\practica 9\\ejercicio_1_6439059\\ejercicio_1_6439059\\Form2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T13:27:05.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\analu\\OneDrive\\Escritorio\\Ondas de las pruebas\\ejercicio_1_6439059\\ejercicio_1_6439059\\Form1.cs",
+              "RelativeDocumentMoniker": "ejercicio_1_6439059\\Form1.cs",
+              "ToolTip": "C:\\Users\\analu\\OneDrive\\Escritorio\\Ondas de las pruebas\\ejercicio_1_6439059\\ejercicio_1_6439059\\Form1.cs",
+              "RelativeToolTip": "ejercicio_1_6439059\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T14:04:50.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\analu\\OneDrive\\Escritorio\\Ondas de las pruebas\\ejercicio_1_6439059\\ejercicio_1_6439059\\Form1.cs",
+              "RelativeDocumentMoniker": "ejercicio_1_6439059\\Form1.cs",
+              "ToolTip": "C:\\Users\\analu\\OneDrive\\Escritorio\\Practica 10\\ejercicio_1_6439059\\ejercicio_1_6439059\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\Practica 10\\ejercicio_1_6439059\\ejercicio_1_6439059\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T13:57:15.288Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
